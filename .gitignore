@@ -1,0 +1,33 @@
+# Model weights
+models/
+output/
+checkpoints/
+*.safetensors
+*.pth
+*.pt
+*.bin
+
+# Datasets
+data/
+*.zip
+
+# Python environments
+venv/
+.venv/
+.venv-q3/
+__pycache__/
+*.pyc
+
+# Cache and logs
+.cache/
+logs/
+runs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+.env
+.env.*
