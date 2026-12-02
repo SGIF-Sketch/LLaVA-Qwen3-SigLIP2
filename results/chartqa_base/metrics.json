@@ -1,0 +1,10 @@
+{
+  "model": "output/q3_pretrain",
+  "dataset": "data/chartqa_llava/test",
+  "total": 2500,
+  "correct": 18,
+  "incorrect": 2482,
+  "relaxed_accuracy": 0.0072,
+  "relaxed_accuracy_percent": 0.72,
+  "batch_size": 4
+}

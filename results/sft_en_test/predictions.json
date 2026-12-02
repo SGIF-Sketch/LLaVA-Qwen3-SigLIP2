@@ -1,0 +1,1154 @@
+[
+  {
+    "index": 0,
+    "image": "data/beans_llava_en/test/images_dl/test_000000.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 1,
+    "image": "data/beans_llava_en/test/images_dl/test_000001.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 2,
+    "image": "data/beans_llava_en/test/images_dl/test_000002.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 3,
+    "image": "data/beans_llava_en/test/images_dl/test_000003.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 4,
+    "image": "data/beans_llava_en/test/images_dl/test_000004.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 5,
+    "image": "data/beans_llava_en/test/images_dl/test_000005.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 6,
+    "image": "data/beans_llava_en/test/images_dl/test_000006.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 7,
+    "image": "data/beans_llava_en/test/images_dl/test_000007.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 8,
+    "image": "data/beans_llava_en/test/images_dl/test_000008.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 9,
+    "image": "data/beans_llava_en/test/images_dl/test_000009.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 10,
+    "image": "data/beans_llava_en/test/images_dl/test_000010.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 11,
+    "image": "data/beans_llava_en/test/images_dl/test_000011.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 12,
+    "image": "data/beans_llava_en/test/images_dl/test_000012.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 13,
+    "image": "data/beans_llava_en/test/images_dl/test_000013.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 14,
+    "image": "data/beans_llava_en/test/images_dl/test_000014.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 15,
+    "image": "data/beans_llava_en/test/images_dl/test_000015.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 16,
+    "image": "data/beans_llava_en/test/images_dl/test_000016.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 17,
+    "image": "data/beans_llava_en/test/images_dl/test_000017.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 18,
+    "image": "data/beans_llava_en/test/images_dl/test_000018.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 19,
+    "image": "data/beans_llava_en/test/images_dl/test_000019.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 20,
+    "image": "data/beans_llava_en/test/images_dl/test_000020.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 21,
+    "image": "data/beans_llava_en/test/images_dl/test_000021.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 22,
+    "image": "data/beans_llava_en/test/images_dl/test_000022.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 23,
+    "image": "data/beans_llava_en/test/images_dl/test_000023.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 24,
+    "image": "data/beans_llava_en/test/images_dl/test_000024.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 25,
+    "image": "data/beans_llava_en/test/images_dl/test_000025.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 26,
+    "image": "data/beans_llava_en/test/images_dl/test_000026.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 27,
+    "image": "data/beans_llava_en/test/images_dl/test_000027.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 28,
+    "image": "data/beans_llava_en/test/images_dl/test_000028.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 29,
+    "image": "data/beans_llava_en/test/images_dl/test_000029.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 30,
+    "image": "data/beans_llava_en/test/images_dl/test_000030.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 31,
+    "image": "data/beans_llava_en/test/images_dl/test_000031.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 32,
+    "image": "data/beans_llava_en/test/images_dl/test_000032.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 33,
+    "image": "data/beans_llava_en/test/images_dl/test_000033.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 34,
+    "image": "data/beans_llava_en/test/images_dl/test_000034.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 35,
+    "image": "data/beans_llava_en/test/images_dl/test_000035.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 36,
+    "image": "data/beans_llava_en/test/images_dl/test_000036.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 37,
+    "image": "data/beans_llava_en/test/images_dl/test_000037.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 38,
+    "image": "data/beans_llava_en/test/images_dl/test_000038.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 39,
+    "image": "data/beans_llava_en/test/images_dl/test_000039.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 40,
+    "image": "data/beans_llava_en/test/images_dl/test_000040.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 41,
+    "image": "data/beans_llava_en/test/images_dl/test_000041.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 42,
+    "image": "data/beans_llava_en/test/images_dl/test_000042.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Angular Leaf Spot",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": true
+  },
+  {
+    "index": 43,
+    "image": "data/beans_llava_en/test/images_dl/test_000043.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 44,
+    "image": "data/beans_llava_en/test/images_dl/test_000044.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 45,
+    "image": "data/beans_llava_en/test/images_dl/test_000045.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 46,
+    "image": "data/beans_llava_en/test/images_dl/test_000046.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 47,
+    "image": "data/beans_llava_en/test/images_dl/test_000047.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 48,
+    "image": "data/beans_llava_en/test/images_dl/test_000048.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 49,
+    "image": "data/beans_llava_en/test/images_dl/test_000049.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 50,
+    "image": "data/beans_llava_en/test/images_dl/test_000050.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Angular Leaf Spot",
+    "predicted_class": "Angular Leaf Spot",
+    "correct": false
+  },
+  {
+    "index": 51,
+    "image": "data/beans_llava_en/test/images_dl/test_000051.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 52,
+    "image": "data/beans_llava_en/test/images_dl/test_000052.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 53,
+    "image": "data/beans_llava_en/test/images_dl/test_000053.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 54,
+    "image": "data/beans_llava_en/test/images_dl/test_000054.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 55,
+    "image": "data/beans_llava_en/test/images_dl/test_000055.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 56,
+    "image": "data/beans_llava_en/test/images_dl/test_000056.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 57,
+    "image": "data/beans_llava_en/test/images_dl/test_000057.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 58,
+    "image": "data/beans_llava_en/test/images_dl/test_000058.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 59,
+    "image": "data/beans_llava_en/test/images_dl/test_000059.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 60,
+    "image": "data/beans_llava_en/test/images_dl/test_000060.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 61,
+    "image": "data/beans_llava_en/test/images_dl/test_000061.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 62,
+    "image": "data/beans_llava_en/test/images_dl/test_000062.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 63,
+    "image": "data/beans_llava_en/test/images_dl/test_000063.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 64,
+    "image": "data/beans_llava_en/test/images_dl/test_000064.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 65,
+    "image": "data/beans_llava_en/test/images_dl/test_000065.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 66,
+    "image": "data/beans_llava_en/test/images_dl/test_000066.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 67,
+    "image": "data/beans_llava_en/test/images_dl/test_000067.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 68,
+    "image": "data/beans_llava_en/test/images_dl/test_000068.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 69,
+    "image": "data/beans_llava_en/test/images_dl/test_000069.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 70,
+    "image": "data/beans_llava_en/test/images_dl/test_000070.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 71,
+    "image": "data/beans_llava_en/test/images_dl/test_000071.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 72,
+    "image": "data/beans_llava_en/test/images_dl/test_000072.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 73,
+    "image": "data/beans_llava_en/test/images_dl/test_000073.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 74,
+    "image": "data/beans_llava_en/test/images_dl/test_000074.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 75,
+    "image": "data/beans_llava_en/test/images_dl/test_000075.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 76,
+    "image": "data/beans_llava_en/test/images_dl/test_000076.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 77,
+    "image": "data/beans_llava_en/test/images_dl/test_000077.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 78,
+    "image": "data/beans_llava_en/test/images_dl/test_000078.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 79,
+    "image": "data/beans_llava_en/test/images_dl/test_000079.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 80,
+    "image": "data/beans_llava_en/test/images_dl/test_000080.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 81,
+    "image": "data/beans_llava_en/test/images_dl/test_000081.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 82,
+    "image": "data/beans_llava_en/test/images_dl/test_000082.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 83,
+    "image": "data/beans_llava_en/test/images_dl/test_000083.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 84,
+    "image": "data/beans_llava_en/test/images_dl/test_000084.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 85,
+    "image": "data/beans_llava_en/test/images_dl/test_000085.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Bean Rust",
+    "prediction": "Bean Rust",
+    "predicted_class": "Bean Rust",
+    "correct": true
+  },
+  {
+    "index": 86,
+    "image": "data/beans_llava_en/test/images_dl/test_000086.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 87,
+    "image": "data/beans_llava_en/test/images_dl/test_000087.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 88,
+    "image": "data/beans_llava_en/test/images_dl/test_000088.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 89,
+    "image": "data/beans_llava_en/test/images_dl/test_000089.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 90,
+    "image": "data/beans_llava_en/test/images_dl/test_000090.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 91,
+    "image": "data/beans_llava_en/test/images_dl/test_000091.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 92,
+    "image": "data/beans_llava_en/test/images_dl/test_000092.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 93,
+    "image": "data/beans_llava_en/test/images_dl/test_000093.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 94,
+    "image": "data/beans_llava_en/test/images_dl/test_000094.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 95,
+    "image": "data/beans_llava_en/test/images_dl/test_000095.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 96,
+    "image": "data/beans_llava_en/test/images_dl/test_000096.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 97,
+    "image": "data/beans_llava_en/test/images_dl/test_000097.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 98,
+    "image": "data/beans_llava_en/test/images_dl/test_000098.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 99,
+    "image": "data/beans_llava_en/test/images_dl/test_000099.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 100,
+    "image": "data/beans_llava_en/test/images_dl/test_000100.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 101,
+    "image": "data/beans_llava_en/test/images_dl/test_000101.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 102,
+    "image": "data/beans_llava_en/test/images_dl/test_000102.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 103,
+    "image": "data/beans_llava_en/test/images_dl/test_000103.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 104,
+    "image": "data/beans_llava_en/test/images_dl/test_000104.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 105,
+    "image": "data/beans_llava_en/test/images_dl/test_000105.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 106,
+    "image": "data/beans_llava_en/test/images_dl/test_000106.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 107,
+    "image": "data/beans_llava_en/test/images_dl/test_000107.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 108,
+    "image": "data/beans_llava_en/test/images_dl/test_000108.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 109,
+    "image": "data/beans_llava_en/test/images_dl/test_000109.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 110,
+    "image": "data/beans_llava_en/test/images_dl/test_000110.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 111,
+    "image": "data/beans_llava_en/test/images_dl/test_000111.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 112,
+    "image": "data/beans_llava_en/test/images_dl/test_000112.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 113,
+    "image": "data/beans_llava_en/test/images_dl/test_000113.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 114,
+    "image": "data/beans_llava_en/test/images_dl/test_000114.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 115,
+    "image": "data/beans_llava_en/test/images_dl/test_000115.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 116,
+    "image": "data/beans_llava_en/test/images_dl/test_000116.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 117,
+    "image": "data/beans_llava_en/test/images_dl/test_000117.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 118,
+    "image": "data/beans_llava_en/test/images_dl/test_000118.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 119,
+    "image": "data/beans_llava_en/test/images_dl/test_000119.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 120,
+    "image": "data/beans_llava_en/test/images_dl/test_000120.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 121,
+    "image": "data/beans_llava_en/test/images_dl/test_000121.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 122,
+    "image": "data/beans_llava_en/test/images_dl/test_000122.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 123,
+    "image": "data/beans_llava_en/test/images_dl/test_000123.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 124,
+    "image": "data/beans_llava_en/test/images_dl/test_000124.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 125,
+    "image": "data/beans_llava_en/test/images_dl/test_000125.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 126,
+    "image": "data/beans_llava_en/test/images_dl/test_000126.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  },
+  {
+    "index": 127,
+    "image": "data/beans_llava_en/test/images_dl/test_000127.jpg",
+    "question": "<image>\nWhat is the condition of this bean leaf?\nAnswer with only one category: Healthy, Bean Rust, or Angular Leaf Spot.",
+    "answer": "Healthy",
+    "prediction": "Healthy",
+    "predicted_class": "Healthy",
+    "correct": true
+  }
+]

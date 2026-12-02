@@ -1,0 +1,10 @@
+{
+  "model": "output/q3_chartqa_grpo",
+  "dataset": "data/chartqa_llava/test",
+  "total": 2500,
+  "correct": 397,
+  "incorrect": 2103,
+  "relaxed_accuracy": 0.1588,
+  "relaxed_accuracy_percent": 15.879999999999999,
+  "batch_size": 4
+}

@@ -1,0 +1,49 @@
+{
+  "total": 128,
+  "correct": 0,
+  "accuracy": 0.0,
+  "macro_precision": 0.0,
+  "macro_recall": 0.0,
+  "macro_f1": 0.0,
+  "invalid_predictions": 128,
+  "per_class": {
+    "Healthy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 42
+    },
+    "Bean Rust": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 43
+    },
+    "Angular Leaf Spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 43
+    }
+  },
+  "confusion_matrix": {
+    "Healthy": {
+      "Healthy": 0,
+      "Bean Rust": 0,
+      "Angular Leaf Spot": 0,
+      "无法识别": 42
+    },
+    "Bean Rust": {
+      "Healthy": 0,
+      "Bean Rust": 0,
+      "Angular Leaf Spot": 0,
+      "无法识别": 43
+    },
+    "Angular Leaf Spot": {
+      "Healthy": 0,
+      "Bean Rust": 0,
+      "Angular Leaf Spot": 0,
+      "无法识别": 43
+    }
+  }
+}
